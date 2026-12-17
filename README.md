@@ -1,327 +1,253 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1F33,55:12395C,100:C4572D&height=260&section=header&text=Abdoulaye%20Djigo&fontSize=58&fontColor=ffffff&fontAlignY=40&desc=DATA%20ENGINEER%20%C2%B7%20BIG%20DATA%20%C2%B7%20ENGINEERING%20OPERATIONS&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Abdoulaye Djigo"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F33,100:C4572D&height=210&section=header&text=Abdoulaye%20Djigo&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=DATA%20ENGINEERING%20%7C%20DEVOPS%20%7C%20ENGOPS&descSize=18&descAlignY=60" width="100%" alt="Abdoulaye Djigo"/>
 
-<a href="https://github.com/abdoudjigo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C4572D&center=true&vCenter=true&width=760&lines=Je+construis+des+pipelines+de+donn%C3%A9es+fiables;De+la+donn%C3%A9e+brute+%C3%A0+la+d%C3%A9cision;Laur%C3%A9at+P.A.S+Challenge+2026+%C2%B7+Agriculture;Dakar%2C+S%C3%A9n%C3%A9gal+%F0%9F%87%B8%F0%9F%87%B3" alt="Présentation animée"/>
-</a>
+### Data Engineer & DevOps
 
-<br/><br/>
+**De l'ingénierie des données à l'automatisation des infrastructures.**
 
-[![Lauréat](https://img.shields.io/badge/P.A.S_CHALLENGE_2026-LAUR%C3%89AT_%C2%B7_AGRICULTURE-C4572D?style=for-the-badge)](https://assaman-suuf.tech/)
+[![P.A.S Challenge](https://img.shields.io/badge/🏆_P.A.S_CHALLENGE_2026-LAURÉAT_·_AGRICULTURE-C4572D?style=for-the-badge)](https://assaman-suuf.tech/)
 [![ODC](https://img.shields.io/badge/ORANGE_DIGITAL_CENTER-DEV_DATA_P8-FF7900?style=for-the-badge)](https://www.orange.sn/)
 
-<br/>
+[🌍 Portfolio](https://assaman-suuf.tech/) · [💼 LinkedIn](https://www.linkedin.com/in/abdoulaye-djigo-9898241b6/) · [💻 GitHub](https://github.com/abdoudjigo)
 
-[🌍 **Assaman & Suuf**](https://assaman-suuf.tech/) &nbsp;·&nbsp; [💼 **LinkedIn**](https://www.linkedin.com/in/abdoulaye-djigo-9898241b6/) &nbsp;·&nbsp; [💻 **GitHub**](https://github.com/abdoudjigo)
+📍 Dakar, Sénégal 🇸🇳
 
 </div>
 
-<br/>
+---
+
+## 👨🏽‍💻 À propos de moi
+
+Je suis **Data Engineer en développement vers le DevOps**, avec un intérêt particulier pour la conception, l'automatisation et l'exploitation des infrastructures de données.
+
+Formé à la Data et à l'Intelligence Artificielle à l'École du Code Sonatel Academy – Orange Digital Center, je m'intéresse particulièrement à la manière dont les données sont collectées, transportées, traitées, stockées et mises à disposition pour produire une information fiable.
+
+Mon approche repose sur trois dimensions :
+
+- **Data Engineering :** concevoir des pipelines de données, intégrer des sources hétérogènes, transformer et structurer les données.
+- **DevOps :** automatiser les processus, conteneuriser les applications et faciliter le déploiement et l'exploitation des systèmes.
+- **Cloud & Infrastructure :** approfondir les architectures distribuées, les environnements Cloud et les pratiques d'exploitation.
+
+Mon parcours en géographie, informatique, systèmes et télécommunications m'apporte également une perspective pluridisciplinaire sur les problématiques techniques.
+
+🎯 **Mon ambition : évoluer vers l'EngOps**, à l'intersection du Data Engineering, du DevOps, de l'automatisation et du Cloud.
 
 ---
 
-## ⚡ À propos
-
-> **De l'ingestion jusqu'à l'API et au tableau de bord utilisé pour décider.**
-
-Data Engineer, je conçois et je fais tourner des systèmes de données complets.
-
-Géographe de formation, passé par l'informatique et les télécoms, j'ai un goût particulier pour la **donnée spatiale et climatique**. Je vise un profil **Data All-round** : Data Engineering, Data Analysis et Data Science.
-
-<br/>
+## 🏆 Distinction & reconnaissance
 
 <div align="center">
 
-| 🌾 **11** | 🗺️ **45** | ✅ **345** | 🏆 **102** |
-|:---:|:---:|:---:|:---:|
-| sources ouvertes<br/>intégrées | départements<br/>couverts | tests de données<br/>automatiques | équipes battues<br/>au P.A.S Challenge |
+### LAURÉAT DU P.A.S CHALLENGE SALTIS 2026
+
+**Thématique Agriculture**
+
+🏅 Projet : **Assaman & Suuf**
+
+Équipe : **AKAI**
+
+102 équipes · 11 pays
 
 </div>
 
----
+Avec l'équipe AKAI, nous avons été distingués lors du P.A.S Challenge SALTIS 2026 pour notre projet Assaman & Suuf, une plateforme d'aide à la décision agricole destinée au Sénégal.
 
-## 🏆 Distinction
+En tant que Lead technique, j'ai contribué à la conduite technique du projet et au développement de la solution.
 
-<div align="center">
-
-### P.A.S CHALLENGE 2026 · LAURÉAT AGRICULTURE
-
-**SALTIS Techinov · African AI & Deep Tech Forum · Dakar**
-
-Équipe **AKAI**, lauréate avec **Assaman & Suuf**
-`102 équipes` · `327 jeunes` · `11 pays`
-
-</div>
+[🌍 Découvrir Assaman & Suuf](https://assaman-suuf.tech/)
 
 ---
 
-# 🚀 Projets phares
+## 🚀 Projets sélectionnés
 
-## 01 · Assaman & Suuf — *Ciel & Terre*
+### 01. Assaman & Suuf — Plateforme d'aide à la décision agricole
 
-[![Lauréat](https://img.shields.io/badge/P.A.S_CHALLENGE_2026-LAUR%C3%89AT_AGRICULTURE-C4572D?style=flat-square)](https://assaman-suuf.tech/)
+[![Lauréat](https://img.shields.io/badge/P.A.S_CHALLENGE_2026-LAURÉAT-C4572D?style=flat-square)](https://assaman-suuf.tech/)
 [![En ligne](https://img.shields.io/badge/PLATEFORME-EN_LIGNE-2EA44F?style=flat-square)](https://assaman-suuf.tech/)
 
-Plateforme d'aide à la décision agricole pour le Sénégal. Elle **prévoit la pluie de la saison avant les semis** et indique quoi semer, quand, et où envoyer les intrants en priorité. Deux parcours : **agriculteurs** et **ONG / État**.
+**Transformer les données climatiques et agricoles en décisions utiles pour le secteur agricole sénégalais.**
 
-| Couche | Ce qui a été construit |
+Assaman & Suuf est une plateforme qui exploite les données agricoles et climatiques pour aider les producteurs, les ONG et les services de l'État à anticiper les conditions de la saison agricole et à mieux orienter les décisions relatives aux cultures et aux intrants.
+
+**Contributions et dimensions techniques :**
+
+- Leadership technique au sein de l'équipe AKAI composée de cinq membres.
+- Intégration de données agricoles et climatiques provenant de plusieurs sources.
+- Conception de pipelines d'ingestion et de traitement.
+- Stockage et transformation des données pour leur exploitation.
+- Contribution au développement des API et de la plateforme web.
+- Exploitation des données pour les fonctionnalités d'aide à la décision.
+
+**Environnement technique :**
+
+`Python` `SQL` `PostgreSQL` `MongoDB` `Apache NiFi` `Apache Kafka` `Airbyte` `Snowflake` `dbt` `FastAPI` `Docker` `React` `Scikit-learn`
+
+🌍 Couverture : 45 départements du Sénégal.
+
+[🌍 Accéder à la plateforme](https://assaman-suuf.tech/) · [💻 Consulter le code source](https://github.com/abdoudjigo/assaman-suuf)
+
+---
+
+### 02. SenMarket — Plateforme de données end-to-end
+
+[![En développement](https://img.shields.io/badge/STATUT-EN_DÉVELOPPEMENT-F2C811?style=flat-square)](https://github.com/abdoudjigo/senmarket)
+[![Progression](https://img.shields.io/badge/MODULES_LIVRÉS-2%2F11-2EA44F?style=flat-square)](https://github.com/abdoudjigo/senmarket)
+
+**Construire progressivement une infrastructure de données complète à partir d'une marketplace simulée.**
+
+SenMarket est un projet de conception d'une marketplace sénégalaise simulant notamment les commandes, les paiements Wave et Orange Money ainsi que les interactions commerciales.
+
+L'objectif est de construire progressivement une plateforme de données permettant de travailler sur l'ensemble du cycle de vie de la donnée.
+
+**Réalisations actuelles :**
+
+- Génération de données simulant une activité de marketplace.
+- Nettoyage et préparation des données.
+- Stockage relationnel avec PostgreSQL.
+- Stockage documentaire avec MongoDB.
+- Intégration de Redis.
+
+**Architecture cible en évolution :**
+
+Ingestion → Stockage → Traitement → Transformation → Orchestration → Exploitation.
+
+**Technologies :**
+
+`Python` `PostgreSQL` `MongoDB` `Redis`
+
+[💻 Explorer le dépôt](https://github.com/abdoudjigo/senmarket)
+
+---
+
+### 03. EduSmart Decision Platform — Data Engineering & BI
+
+**Centraliser des données hétérogènes pour alimenter un environnement décisionnel.**
+
+Projet de conception d'une chaîne de traitement de données intégrant plusieurs sources pour alimenter un Data Warehouse et faciliter l'analyse à travers des tableaux de bord.
+
+**Réalisations :**
+
+- Intégration de données provenant de PostgreSQL, MySQL, CSV, MongoDB et Redis.
+- Nettoyage et contrôle des anomalies.
+- Transformation et préparation des données.
+- Alimentation d'un Data Warehouse.
+- Création de tableaux de bord décisionnels avec Power BI.
+
+**Technologies :**
+
+`PostgreSQL` `MySQL` `MongoDB` `Redis` `SQL` `Power BI`
+
+---
+
+### 04. Gestion des données étudiantes — Application Web & API
+
+**Développer une application pour centraliser et exploiter les données académiques.**
+
+Application web permettant de gérer les informations des étudiants et de consulter des indicateurs statistiques.
+
+**Fonctionnalités :**
+
+- Gestion des étudiants et des informations académiques.
+- Gestion des notes et des archives.
+- Importation des données.
+- Développement d'une API REST.
+- Tableau de bord statistique avec Chart.js.
+
+**Architecture technique :**
+
+`HTML` `Tailwind CSS` `JavaScript` → `FastAPI` `Python` → `PostgreSQL`
+
+[💻 Explorer le dépôt](https://github.com/abdoudjigo/Gestion-donnees-etudiantes)
+
+---
+
+## 🧰 Compétences techniques & domaines d'ingénierie
+
+Mon approche ne se limite pas à l'utilisation d'outils. Je m'intéresse à la conception et au fonctionnement des systèmes qui permettent de collecter, traiter, stocker, déployer et exploiter les données.
+
+| Domaine d'ingénierie | Compétences & technologies |
 |---|---|
-| 📥 **Données** | 11 sources ouvertes (CHIRPS, NASA POWER, NOAA, SoilGrids, DAPSA…) sur 45 départements, chargées dans Snowflake |
-| 🔄 **Transformation** | Modèles dbt et 345 tests de données automatiques |
-| 🧠 **Machine learning** | Prévision de saison, risque de faux départ au semis, répartition des stocks |
-| 🌐 **API et web** | FastAPI, React, carte interactive, déploiement avec Docker et GitHub Actions |
+| **Langages & programmation** | Python · SQL · JavaScript · Bash |
+| **Ingestion & intégration des données** | Apache NiFi · Airbyte · Apache Kafka · ETL / ELT |
+| **Traitement des données** | Pandas · NumPy · Apache Spark · PySpark · Hadoop |
+| **Transformation & modélisation** | dbt · SQL · Modélisation des données · Qualité des données |
+| **Bases de données** | PostgreSQL · MySQL · MongoDB · Redis · Elasticsearch |
+| **Data Warehouse & stockage analytique** | Snowflake · Data Warehousing · Lakehouse |
+| **Backend & développement d'API** | FastAPI · Pydantic · API REST |
+| **DevOps & conteneurisation** | Linux · Docker · Kubernetes |
+| **Automatisation & CI/CD** | Git · GitHub Actions · Jenkins |
+| **Cloud & infrastructure** | AWS |
+| **Business Intelligence & visualisation** | Power BI · Excel · DAX · Chart.js |
+| **Machine Learning** | Scikit-learn · Régression · Random Forest · XGBoost |
 
-**Résultats sur le jeu de test (2016-2025)**
+### ⚙️ Pratiques d'ingénierie
 
-| Mesure | Notre modèle | Référence |
-|---|:---:|:---:|
-| Erreur sur la pluie de saison | **111 mm** | 122 mm |
-| Bonne classe de saison | **58,7 %** | 38,4 % |
+`ETL / ELT` · `Data Pipelines` · `Data Integration` · `Data Modeling` · `Data Warehousing` · `Data Quality` · `Batch Processing` · `Stream Processing` · `Containerization` · `CI/CD` · `API Development` · `Workflow Automation`
 
-`Python` `SQL` `Snowflake` `dbt` `FastAPI` `Scikit-learn` `React` `Docker` `GitHub Actions`
+### 🎯 Axes de progression
 
-[🌍 **Voir la plateforme**](https://assaman-suuf.tech/) &nbsp;·&nbsp; [💻 **Code source**](https://github.com/abdoudjigo/assaman-suuf)
-
-<br/>
-
----
-
-## 02 · SenMarket
-
-![Statut](https://img.shields.io/badge/STATUT-EN_COURS-F2C811?style=flat-square)
-![Modules](https://img.shields.io/badge/MODULES_TERMIN%C3%89S-2_%2F_11-2EA44F?style=flat-square)
-
-Marketplace sénégalaise simulée (commandes, paiements Wave et Orange Money, avis). Elle sert de **fil rouge pour construire une plateforme de données complète**, module après module.
-
-- ✅ **Livré** : génération et nettoyage des données, PostgreSQL, MongoDB, Redis
-- 🛠️ **Au programme** : Spark, Kafka, Lakehouse, dbt, Airflow, Docker, Kubernetes, CI/CD, AWS
-
-`Python` `PostgreSQL` `MongoDB` `Redis` `Spark` `Kafka` `dbt` `Airflow` `Docker` `Kubernetes`
-
-[💻 **Explorer SenMarket**](https://github.com/abdoudjigo/senmarket)
-
-<br/>
+- **Data Engineering :** conception de pipelines robustes, traitement distribué et architecture de plateformes de données.
+- **DevOps :** conteneurisation, automatisation, intégration et déploiement continus.
+- **Cloud :** infrastructure, déploiement et exploitation de services Cloud.
+- **EngOps :** convergence du Data Engineering, du DevOps et de l'exploitation des infrastructures.
 
 ---
 
-## 03 · Gestion des données étudiantes
+## 🎓 Formation
 
-![Full Stack](https://img.shields.io/badge/PROJET-FULL_STACK-6F42C1?style=flat-square)
-
-Application web pour gérer et analyser les données des étudiants : CRUD, notes et moyennes, archivage, import JSON et tableau de bord statistique.
-
-```text
-HTML · Tailwind · JavaScript  ──►  FastAPI · Pydantic  ──►  PostgreSQL
-```
-
-`Python` `FastAPI` `PostgreSQL` `JavaScript` `Tailwind CSS` `Chart.js`
-
-[💻 **Explorer le dépôt**](https://github.com/abdoudjigo/Gestion-donnees-etudiantes)
-
-<br/>
+| Formation | Établissement | Période |
+|---|---|---|
+| **Certification en Développement Data & IA** | École du Code Sonatel Academy – Orange Digital Center | 2026 |
+| **Licence en Systèmes, Réseaux et Télécommunications** | Université Dakar Bourguiba | 2024 – 2025 |
+| **DTS en Maintenance Réseaux** | Centre de Technologie et d'Ingénierie | 2023 |
+| **Études en Géographie** | Université Cheikh Anta Diop de Dakar | 2 ans |
+| **Baccalauréat L2** | Lycée Mixte Maurice Delafosse | 2018 – 2019 |
 
 ---
 
-# 🛠️ Engineering Capabilities
+## 📜 Certifications & attestations
 
-> *Ce que je sais construire, et avec quoi.*
+| Certification | Organisme | Attestation |
+|---|---|---|
+| **Python** | freeCodeCamp | [Voir le certificat ↗](https://www.freecodecamp.org/certification/abdoulaye_djigo/python-v9) |
+| **Relational Databases** | freeCodeCamp | [Voir le certificat ↗](https://www.freecodecamp.org/certification/abdoulaye_djigo/relational-databases-v9) |
+| **Elastic Ecosystem and Technical Essentials** | Elastic | [Voir le badge ↗](https://learn.elastic.co/share/gamification/badges/external/1e8b51e8-7ddf-4fdb-b333-46f2d263414e?lang=en) |
+| **Statement of Accomplishment — Data Track** | DataCamp | [Voir l'attestation ↗](https://www.datacamp.com/completed/statement-of-accomplishment/track/d887a549ddf73ef9461ce6c2e3f45aceb0c3b5cd?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa) |
 
-```mermaid
-flowchart LR
-    A[📡 Sources<br/>APIs · fichiers · bases] --> B[📥 Ingestion]
-    B --> C[🗄️ Stockage]
-    C --> D[🔄 Transformation]
-    D --> E[✅ Qualité]
-    E --> F[🌐 Exposition<br/>API · BI]
-    F --> G[🎯 Décision]
+---
 
-    style A fill:#0B1F33,stroke:#C4572D,color:#fff
-    style B fill:#0B1F33,stroke:#C4572D,color:#fff
-    style C fill:#0B1F33,stroke:#C4572D,color:#fff
-    style D fill:#0B1F33,stroke:#C4572D,color:#fff
-    style E fill:#0B1F33,stroke:#C4572D,color:#fff
-    style F fill:#0B1F33,stroke:#C4572D,color:#fff
-    style G fill:#C4572D,stroke:#C4572D,color:#fff
-```
-
-<table>
-<tr>
-<td width="25%" valign="top">
-
-### 📥 Ingestion
-Collecter la donnée, en lot ou en continu.
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white)
-![NiFi](https://img.shields.io/badge/NiFi-728E9B?style=flat-square&logo=apachenifi&logoColor=white)
-
-</td>
-<td width="25%" valign="top">
-
-### 🗄️ Stockage
-Modéliser et héberger selon l'usage.
-
-<br/>
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-
-</td>
-<td width="25%" valign="top">
-
-### 🔄 Transformation
-Nettoyer, modéliser, calculer à grande échelle.
-
-<br/>
-
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
-
-</td>
-<td width="25%" valign="top">
-
-### ⏱️ Orchestration
-Planifier et fiabiliser les pipelines.
-
-<br/>
-
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="25%" valign="top">
-
-### 🧠 Machine learning
-Prévoir et aider à décider.
-
-<br/>
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
-![Random Forest](https://img.shields.io/badge/Random_Forest-2E7D32?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-</td>
-<td width="25%" valign="top">
-
-### 🌐 API & Web
-Exposer la donnée aux utilisateurs.
-
-<br/>
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</td>
-<td width="25%" valign="top">
-
-### 📊 Business Intelligence
-Rendre la donnée lisible.
-
-<br/>
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-</td>
-<td width="25%" valign="top">
-
-### ☁️ DevOps & Cloud
-Déployer et faire tourner en production.
-
-<br/>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-</td>
-</tr>
-</table>
+## 📊 Activité GitHub
 
 <div align="center">
 
-**Pratiques**
+<img src="https://github-readme-stats.vercel.app/api?username=abdoudjigo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1F33&title_color=C4572D&icon_color=C4572D" height="165" alt="Statistiques GitHub"/>
 
-`ETL / ELT` · `Modélisation de données` · `Data Warehousing` · `Lakehouse` · `Batch & Streaming` · `Qualité des données` · `CI/CD` · `Conteneurisation` · `APIs REST` · `Scrum`
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdoudjigo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1F33&title_color=C4572D" height="165" alt="Langages les plus utilisés"/>
 
 </div>
 
 ---
 
-# 🎓 Formation & certifications
+## 🤝 Me contacter
 
-### Parcours académique
+Je suis ouvert aux opportunités professionnelles, aux collaborations et aux projets autour de :
 
-| 🎓 Formation | 🏛️ Établissement |
-|---|---|
-| **Dev Data P8** · Data Development & AI | Sonatel Académie · Orange Digital Center |
-| **Licence** · Systèmes, Réseaux et Télécommunications | Université Dakar Bourguiba |
-| **Géographie** | Université Cheikh Anta Diop de Dakar |
-
-### Certifications
-
-| 📜 Certification | 🏢 Émetteur | 🔗 Preuve |
-|---|---|:---:|
-| **Python** | freeCodeCamp | [Voir ↗](https://www.freecodecamp.org/certification/abdoulaye_djigo/python-v9) |
-| **Relational Databases** | freeCodeCamp | [Voir ↗](https://www.freecodecamp.org/certification/abdoulaye_djigo/relational-databases-v9) |
-| **Elastic Ecosystem and Technical Essentials** | Elastic | [Voir ↗](https://learn.elastic.co/share/gamification/badges/external/1e8b51e8-7ddf-4fdb-b333-46f2d263414e?lang=en) |
-| **Statement of Accomplishment** | DataCamp | [Voir ↗](https://www.datacamp.com/completed/statement-of-accomplishment/track/d887a549ddf73ef9461ce6c2e3f45aceb0c3b5cd?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa) |
-
----
-
-# 📈 Activité GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdoudjigo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1F33&title_color=C4572D&icon_color=C4572D" alt="Statistiques GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdoudjigo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1F33&title_color=C4572D" alt="Langages principaux"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=abdoudjigo&theme=tokyonight&hide_border=true&background=0B1F33&ring=C4572D&fire=C4572D&currStreakLabel=C4572D" alt="Série de contributions"/>
-
-</div>
-
----
-
-# 🤝 Travaillons ensemble
-
-Ouvert aux opportunités en **Data Engineering**, **Big Data** et **Cloud / DevOps**.
+- Data Engineering & Big Data
+- DevOps & automatisation
+- Data Platforms & infrastructures
+- Cloud Engineering
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdoulaye-djigo-9898241b6/)
-[![Assaman & Suuf](https://img.shields.io/badge/assaman--suuf.tech-En_ligne-0B7A75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://assaman-suuf.tech/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Découvrir_mes_projets-0B7A75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://assaman-suuf.tech/)
+[![GitHub](https://img.shields.io/badge/GitHub-Mes_dépôts-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdoudjigo)
 
-<br/>
+### BUILD · AUTOMATE · ENGINEER
 
-**BUILD. CONNECT. TRANSFORM.**
-*AKAI — Alliance for Knowledge, Action & Innovation*
+*De la donnée à l'infrastructure. De l'ingénierie à l'exploitation.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4572D,55:12395C,100:0B1F33&height=120&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4572D,100:0B1F33&height=110&section=footer" width="100%" alt="Pied de page"/>
 
 </div>
